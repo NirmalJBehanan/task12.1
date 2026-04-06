@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <header>
+            <h1>Student Application Form</h1>
+        </header>
+
+        <main>
+            <section>
+
+                
+                <div class="form-container">
+                    <form>
+
+                        <label>First Name</label>
+                        <input type="text" id="fname" required>
+
+                        <label>Last Name</label>
+                        <input type="text" id="lname" required>
+
+                        <label>Email</label>
+                        <input type="email" id="email" required>
+
+                        <label>Address</label>
+                        <textarea id="address" required></textarea>
+
+                        <label>Pincode</label>
+                        <input id="pincode" type="text" required>
+
+                        <label>Gender</label>
+                        <ul class="gender">
+                            <li>
+                                <input type="radio" name="gender" value="Male" required>
+                                <label>Male</label>
+                            </li>
+                            <li>
+                                <input type="radio" name="gender" value="Female" required>
+                                <label>Female</label>
+                            </li>
+                        </ul>
+
+                        <label>State</label>
+                        <input id="state" type="text" required>
+
+                        <label>Country</label>
+                        <input id="country" type="text" required>
+
+                        <div class="button-one">
+                            <button id="btn" type="submit">Submit</button>
+                        </div>
+
+                    </form>
+                </div>
+
+                
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>First Name</th>
+                                <th>Last Name</th>
+                                <th>Email</th>
+                                <th>Address</th>
+                                <th>Pincode</th>
+                                <th>Gender</th>
+                                <th>State</th>
+                                <th>Country</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+
+            </section>
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
